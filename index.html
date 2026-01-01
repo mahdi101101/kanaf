@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+      integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="./node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./header.css" />
+  </head>
+
+  <body>
+    <header class="main-header container">
+      <nav class="nav container">
+        <a href="#">
+          <img src="./icone/Pasted image (4).png" alt="" />
+        </a>
+        <div class="nav__toggler">
+          <div class="bar bar-one"></div>
+          <div class="bar bar-two"></div>
+          <div class="bar bar-three"></div>
+        </div>
+        <ul class="list nav__list">
+          <li class="nav__item"><a href="#">خانه </a></li>
+          <li class="nav__item"><a href="#">خدمات</a></li>
+          <li class="nav__item">
+            <a href="./pages/products/index.html">محصولات</a>
+          </li>
+          <li class="nav__item"><a href="#aboutme">درباره ما </a></li>
+          <li class="nav__item"><a href="#contact">تماس با ما </a></li>
+
+          <!-- <a href="#" class="btn btn--primary btn--block">دانلود تپسی</a> -->
+        </ul>
+
+        <div class="icons">
+          <div class="cart-btn">
+            <a class="show-model" href="#"
+              ><img src="../../icone/Pasted image (2).png" alt="سبد خرید"
+            /></a>
+            <div class="cart-items">0</div>
+          </div>
+
+          <div class="profile">
+            <a href="./pages/login/index.html"
+              ><img src="../../icone/Pasted image.png" alt="پروفایل"
+            /></a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="cart-center">
+      <div class="backdrop"></div>
+
+      <!-- <button class="btn show-modal">show modal</button> -->
+      <div class="cart">
+        <h3 class="cart-title">سبد خرید</h3>
+        <div class="cart-content">
+          <!-- single item -->
+          <!-- <div class="cart-item">
+          <img class="cart-item-img" src="./images/product-2.jpeg" />
+          <div class="cart-item-desc">
+            <h4>product title</h4>
+            <h5>$ 12.99</h5>
+          </div>
+          <div class="cart-item-conteoller">
+            <i class="fas fa-chevron-up"></i>
+            <p>1</p>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div> -->
+        </div>
+
+        <span class="cart-total"></span>
+
+        <div class="cart-footer">
+          <button class="btn clear-cart">پاک کردن</button>
+          <button class="btn cart-item-confirm">برو به صفحه ی پرداخت</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ...................................baner................................ -->
+    <div class="container my-5">
+      <div class="image-container">
+        <img src="./photos/Pasted image.png" alt="تصویر اصلی" />
+        <div class="overlay">
+          <h1>ترمووال، نسل جدید دیوارپوش</h1>
+          <p>توضیحات کوتاه درباره تصویر یا محصول</p>
+          <button>کلیک کنید</button>
+        </div>
+      </div>
+    </div>
+    <!-- ...............................end of banner................................ -->
+
+    <!-- ................................search............................. -->
+    <section class="dekor">
+      <div class="container">
+        <div class="row justify-content-center align-items-center">
+          <!-- تصویر -->
+          <div class="dekor-img-search col-12 col-md-6 mb-4 mb-md-0">
+            <img src="./photos/Pasted image (2).png" alt="دکور کناف" />
+          </div>
+
+          <!-- متن و سرچ -->
+          <div
+            class="dekor-text-search col-12 col-md-6 d-flex flex-column align-items-center"
+          >
+            <h1>طرح‌ مدرن کناف سقف پذیرایی شهر دکور</h1>
+            <p>
+              طرح‌های مدرن کناف سقف پذیرایی، جلوه‌ای زیبا و آرامش‌بخش ایجاد
+              می‌کنند.
+            </p>
+
+            <div class="box-search mt-3">
+              <input type="search" placeholder="جستجو کنید..." />
+              <img src="./icone/Pasted image (3).png" alt="آیکون جستجو" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ................................END OF search............................. -->
+
+    <!-- ...................................ABOUT ME .................................... -->
+    <section>
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-start">
+          <!-- متن -->
+          <div class="d-flex flex-column col-12 col-md-6 mb-4">
+            <div class="paragraph-heading">
+              <h1>شهر دکور</h1>
+              <h2>طراحی و دکوراسیون داخلی</h2>
+            </div>
+
+            <div class="box-paragraph">
+              <p>
+                شهر دکور با بیش از ۱۰ سال سابقه در زمینه‌های طراحی و دکوراسیون
+                داخلی، فضای خانه و محل کار شما را با توجه به خواسته‌تان و تخصص
+                تیم حرفه‌ای طراحی و اجرا می‌کند.
+                <br />دکوراسیون داخلی، فضای خانه و محل کار شما را متحول می‌کند و
+                آرامش، زیبایی و کارایی را با هم به ارمغان می‌آورد.
+              </p>
+              <button>کلیک کنید</button>
+            </div>
+          </div>
+
+          <!-- تصویر -->
+          <div class="img-paragraph col-12 col-md-5 mb-4">
+            <img src="./photos/Pasted image (4).png" alt="دکوراسیون" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ...................................END OF ABOUT ME .................................... -->
+
+    <!-- ...................................servise .................................... -->
+
+    <h4 class="services__title block-heading container">خدمات شهر دکور</h4>
+    <div class="services__tabs container">
+      <a class="tab active" data-tab-target="nav-classic-tab">
+        <img src="./photos/khadamat/Pasted image (2).png" alt="" />
+        <p>کناف</p>
+      </a>
+      <a class="tab" data-tab-target="nav-motopeyk-tab">
+        <img src="./photos/khadamat/Pasted image (3).png" alt="" />
+        <p>کناف</p>
+      </a>
+      <a class="tab" data-tab-target="nav-autopeyk-tab">
+        <img src="./photos/khadamat/Pasted image (4).png" alt="" />
+        <p>کناف</p>
+      </a>
+      <a class="tab" data-tab-target="nav-plus-tab">
+        <img src="./photos/khadamat/Pasted image.png" alt="" />
+        <p>کناف</p>
+      </a>
+      <a class="tab" data-tab-target="nav-tel-tab">
+        <img src="./photos/khadamat/Pasted image (7).png" alt="" />
+        <p>کناف</p>
+      </a>
+      <a class="tab" data-tab-target="nav-hamyar-tab">
+        <img src="./photos/khadamat/Pasted image (6).png" alt="" />
+        <p>کناف</p>
+      </a>
+      <a class="tab" data-tab-target="nav-hamkhat-tab">
+        <img src="./photos/khadamat/Pasted image.png" alt="" />
+        <p>کناف</p>
+      </a>
+      <a class="tab" data-tab-target="nav-taxi-tab">
+        <img src="./photos/khadamat/Pasted image.png" alt="" />
+        <p>کناف</p>
+      </a>
+      <a class="tab" data-tab-target="nav-line-tab">
+        <img src="./photos/khadamat/Pasted image.png" alt="" />
+        <p>کناف</p>
+      </a>
+    </div>
+
+    <!-- ...................................end of servise .................................... -->
+
+    <!-- .....................................PRODUCT........................................ -->
+    <!-- products -->
+    <section class="products">
+      <div
+        class="section-title d-flex justify-content-between align-items-center container"
+      >
+        <h2>محصولات شهر دکور</h2>
+        <a href="./pages/products/">مشاهده همه محصولات</a>
+      </div>
+      <!-- single product -->
+      <div class="products-center">
+        <!-- <div class="product">
+        <div class="img-container">
+          <img src="../../photos/Pasted image (2).png" class="product-img" />
+        </div>
+        <div class="product-desc">
+          <p class="product-price">$ 11.99</p>
+          <p class="product-title">carpet</p>
+        </div>
+        <button class="btn add-to-cart ">
+          <i class="fas fa-shopping-cart"></i>
+          add to cart
+        </button> -->
+      </div>
+    </section>
+    <!-- ....................................END OF PRODUCT................................... -->
+    <!-- ....................................aboutme.......................................... -->
+    <section class="container block" id="aboutme">
+      <h2 class="head-according">درباره شهردکور</h2>
+      <div class="accondion-wrapper">
+        <div class="accordion__intro">
+          <h2 class="accordion__heading">رزومه و سوابق</h2>
+          <span>
+            <span>ویرایش</span>
+            <span>
+              <i class="far fa-edit"></i>
+            </span>
+          </span>
+        </div>
+        <div class="accordion">
+          <header class="accordion__header">
+            <h2 class="accordion__heading">سابقه کاری</h2>
+            <span class="">
+              <i class="fas fa-chevron-circle-left"></i>
+            </span>
+          </header>
+          <div class="accordion__content">
+            <p>
+              لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+              استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله
+              در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد
+              نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
+            </p>
+          </div>
+        </div>
+        <div class="accordion">
+          <header class="accordion__header">
+            <h2 class="accordion__heading">
+              شهر دکور در چه شهر هایی خدمات دارد
+            </h2>
+            <span class="">
+              <i class="fas fa-chevron-circle-left"></i>
+            </span>
+          </header>
+          <div class="accordion__content">
+            <p>
+              لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+              استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله
+              در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد
+              نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
+            </p>
+          </div>
+        </div>
+        <div class="accordion">
+          <header class="accordion__header">
+            <h2 class="accordion__heading">خدمات شهر دکور</h2>
+            <span class="">
+              <i class="fas fa-chevron-circle-left"></i>
+            </span>
+          </header>
+          <div class="accordion__content">
+            <p>
+              لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+              استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و مجله
+              در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد
+              نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ....................................end of aboutme............................... -->
+    <!-- ..................................social............................................ -->
+    <h2 class="block-heading container" id="contact">تماس با ما</h2>
+    <section class="container block">
+      <div class="contact-us">
+        <div class="contact-us__social">
+          <span class="icon-container">
+            <svg class="icon">
+              <use xlink:href="photos/map/svg-sprite.svg#linkedin"></use>
+            </svg>
+          </span>
+          <span class="icon-container">
+            <svg class="icon">
+              <use xlink:href="photos/map/svg-sprite.svg#telegram"></use>
+            </svg>
+          </span>
+          <span class="icon-container">
+            <svg class="icon">
+              <a
+                href="https://www.instagram.com/miladknauf_?igsh=MWVlN2trM3ZiNjhtYw=="
+              >
+                <use xlink:href="photos/map/svg-sprite.svg#twitter"></use>
+              </a>
+            </svg>
+          </span>
+        </div>
+        <div class="contact-us__icons">
+          <div class="icon-holder">
+            <span class="icon-holder__label">info@fronthooks.ir</span>
+            <span class="icon-container">
+              <svg class="icon">
+                <use xlink:href="/photos/map/svg-sprite.svg#Message"></use>
+              </svg>
+            </span>
+          </div>
+          <div class="icon-holder">
+            <span class="icon-holder__label">09182430012</span>
+            <span class="icon-container">
+              <svg class="icon">
+                <use xlink:href="/photos/map/svg-sprite.svg#Calling"></use>
+              </svg>
+            </span>
+          </div>
+          <div class="icon-holder">
+            <span class="icon-holder__label"
+              >کردستان - سنندج - خیابان 1 - کوچه 2.</span
+            >
+            <span class="icon-container">
+              <svg class="icon icon--small">
+                <use xlink:href="/photos/map/svg-sprite.svg#Message"></use>
+              </svg>
+            </span>
+          </div>
+        </div>
+        <div class="contact-us__map">
+          <!-- <img src="./photos/map/map.png" alt="" /> -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3275.846208677169!2d48.5066422733604!3d34.80981084394294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ff19337095ad565%3A0x308ce675990151fc!2z2K_Yp9mG2LTaqdiv2Ycg2YHZhtuMINi02YfbjNivINis2KjYp9ix24zYp9mGINi02YXYp9ix2Ycg27Ig2YfZhdiv2KfZhiDZvtiz2LHYp9mG!5e0!3m2!1sfa!2sde!4v1747249653200!5m2!1sfa!2sde"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+        <div class="contact-us__form">
+          <div class="form-wrapper">
+            <h3>نظرات شما</h3>
+            <form>
+              <input type="text" placeholder="نام و نام خانوادگی " />
+              <input
+                type="email"
+                placeholder="ایمیل خود را وارد کنید"
+                dir="ltr"
+              />
+              <textarea name="" id="" cols="30" rows="10"></textarea>
+              <button type="submit" class="btn btn--primary">ثبت نظر</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ...................................end of social................................... -->
+    <!-- ...................................FOOTER .................................... -->
+    <!-- footer -->
+    <footer class="main-footer">
+      <div class="container footer">
+        <div class="footer__item">
+          <h6>خدمات</h6>
+          <a href="#"> محصولات</a>
+          <a href="#">نصب دکور </a>
+        </div>
+
+        <div class="footer__item">
+          <h6>شهر دکور</h6>
+          <a href="#"> درباره ما</a>
+          <a href="#"> باشکاه مشتریان </a>
+          <a href="#">پرسش های متداول </a>
+        </div>
+
+        <div class="footer__item">
+          <h6>کسب و کار ها</h6>
+          <a href="#">پنل سازمانی </a>
+
+          <a href="#">شرایط و قوانین</a>
+        </div>
+        <div class="footer__item enemad">
+          <div class="footer__enemad">
+            <img src="./photos/enemad.png" alt="" />
+          </div>
+          <div class="footer__enemad">
+            <img src="./photos/enemad.png" alt="" />
+          </div>
+          <div class="footer__enemad">
+            <img src="./photos/enemad.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- /footer -->
+
+    <!-- ...................................ENG OF FOOTER .................................... -->
+
+    <div
+      class="icons-mobile d-flex justify-content-around align-items-center d-xl-none d-lg-none"
+    >
+      <div class="cart-btn cart-btn-mobile">
+        <a class="show-model" href="#"
+          ><img src="../../icone/Pasted image (2).png" alt="سبد خرید"
+        /></a>
+        <div class="cart-items">0</div>
+      </div>
+      <div class="serch-mobile">
+        <img src="./icone/Pasted image (3).png" alt="" />
+      </div>
+      <div class="profile-mobile">
+        <a href="./pages/login/index.html"
+          ><img src="../../icone/Pasted image.png" alt="پروفایل"
+        /></a>
+      </div>
+    </div>
+
+    <!-- <script src=" https://code.jquery.com/jquery-3.5.1.slim.min.js">
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> -->
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

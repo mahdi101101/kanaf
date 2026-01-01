@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    text-align: right;
+}
+
+
+html {
+    font-size: 62.5%;
+}
+
+
+:root {
+    --color-primary: #AAFFEF73;
+    --color-white: #ffff;
+    --color-secondary: #006769;
+    --color-price: #494B10;
+    --color-body: #37474F;
+    --color-primium: #02FAFF;
+}
+
+@font-face {
+    font-family: shabnam;
+    src: url(./fonts/Shabnam.ttf);
+}
+body{
+    font-family: "shabnam";
+}
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color:var(--color-secondary);
+    text-align: right;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+    color: var(--color-secondary);
+    margin-bottom: 20px;
+  }
+
+
+  
+  /*  */
+  
+  
+  .products {
+    padding: 4rem 0;
+  }
+  .section-title h2 {
+    text-align: right;
+    font-size: 2.5rem;
+    margin-bottom: 5rem;
+    text-transform: capitalize;
+    letter-spacing: var(--mainSpacing);
+  }
+  .products-center {
+    width: 90vw;
+    margin: 0 auto;
+    max-width: 1170px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-column-gap: 3rem;
+    grid-row-gap: 5rem;
+  }
+  
+  .product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 8px;
+    background-color: #fff;
+  }
+  
+  .product-img {
+    display: block;
+    width: 100%;
+    min-height: 12rem;
+    border-radius: 8px 8px 0 0;
+  }
+  
+  .product-desc {
+    margin-top: 10px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+  }
+  
+  .product-title {
+    color: var(--mainBlack);
+    font: bold;
+    font-size: 1.1rem;
+  }
+  .product-price {
+    color: var(--primaryColor);
+  }
+  .btn{
+    background: var(--color-primium);
+    border: none;
+    outline: none;
+    padding: 1rem 1.5rem;
+    color: var(--primaryColor);
+    font-weight: bold;
+    margin: 20px 0 15px 0;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .btn:hover{
+background-color: var(--color-primium);
+color: var(--color-white);
+  }

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+ <link rel="stylesheet" href="../../node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+
+
+    <form id="registerForm" action="">
+        <div class="heading-form d-flex justify-content-center align-items-center p-2">
+            <!-- <img src="../../icone/Pasted image (4).png" alt=""> -->
+            <h2>ثبت نام</h2>
+        </div>
+        
+        
+        <div class="form-submit d-flex justify-content-evenly align-items-center ">
+            <div>
+                <!-- <div class=" name-form">
+                    <label for="name">لطفا نام خود را وارد کنید</label>
+                    <input id="name"   type="text">
+                </div> -->
+                <div class="form-floating-custom">
+                    <input type="text" id="customInput"  required />
+                    <label for="customInput">لطفا نام خود را وارد کنید </label>
+                  </div>
+
+                <div class="form-floating-custom family-form">
+                    <input id="family" type="text" required >
+                    <label for="family">نام خانوادگی خود را وارد کنید</label>
+                </div>
+                <div class="form-floating-custom  imail-form">
+                    <input id="emailInput" type="email" required >
+                    <label for="emailInput">لطفا ایمیل خود را وارد کنید</label>
+                </div>
+
+            </div>
+            <div>
+
+                <div class="form-floating-custom phone-form">
+                    <input  id="phoneInput" type="password" required >
+
+                    <label for="phoneInput">لطفا شماره خود را وارد کنید</label>
+                </div>
+                <div class="form-floating-custom password-form">
+                    <input  id="passwordInput" type="password" required >
+                    <label  for="passwordInput">لطفا پسورد خود را وارد کنید</label>
+                </div>
+                <div class="form-floating-custom password-again-form">
+                    <input id="passwordInput" type="password" required >
+                    <label  for="passwordInput">لطفا پسورد خود را وارد کنید</label>
+                </div>
+
+            </div>
+        </div>
+        <div class="d-flex justify-content-evenly align-items-center" >
+            <button  type="submit" id="submitButton" >ثبت نام</button>
+           
+        </div>
+</form>
+
+
+
+
+
+ 
+
+
+    <script src="../../node_modules/bootstrap/dist/js/bootstrap.min.js" ></script>
+    <script src="./login.js" ></script>
+</body>
+</html>
